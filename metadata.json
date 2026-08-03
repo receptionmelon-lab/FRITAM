@@ -1,0 +1,6 @@
+{
+  "name": "FRITAM SARL",
+  "description": "Entreprise spécialisée dans l'emballage, le conditionnement et l'export de fruits, légumes, agrumes et herbes aromatiques depuis le Maroc.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
